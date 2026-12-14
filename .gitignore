@@ -1,0 +1,15 @@
+# Data (large, not versioned)
+data/
+data_banknifty/
+output/
+
+# Secrets / credentials
+.env
+fyers_token.json
+*.log
+
+# Python / env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
